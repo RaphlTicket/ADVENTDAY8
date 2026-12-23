@@ -1,0 +1,21 @@
+h1 {
+    color: white;
+    text-align: center;
+}
+
+body {
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+p { 
+    color: white;
+}
+
+#file {
+    color: white;
+}
+

@@ -4,12 +4,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JEAN'S AUDIO VISUALIZER</title>
+    <title>ADVENT DAY 8 - AUDIO VISUALIZER</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <h1 style="text-align: center;">AUDIO VISUALIZER</h1>
+    <p>Now playing : <span id="trackName">No song selected</span></p>
+    <canvas id="canvas" width="860" height="300"></canvas>
     <input type="file" id="file" accept="audio/*">
     <audio id="audio" controls></audio>
-    <canvas id="canvas" width="800" height="300"></canvas>
     <script src="script.js"></script>
 </body>
 </html>
